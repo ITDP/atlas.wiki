@@ -38,17 +38,16 @@ Also, note that each indicator is part of a "parent" indicator. The parent colum
 
 ## Adding new indicators to the support spreadsheets
 
-Right now there are two support Google Sheets: one with general information about the indicator, and the other with the overlay info for each indicator.
+Right now there are two support Google Sheets: one with general information about the indicators, and the other with the overlay info for each indicator.
 **As you add a new indicator, you should add the information about the new indicator** as such:
 
 ### [Atlas indicators](https://docs.google.com/spreadsheets/d/13LZoiy0RcQ_ivc8SOoiU9ctHq5GQY48dpNbCpU9GzKk/edit?usp=sharing)
 Information to be added to the spreadsheet:
-- `indicator_type`: if it's CITY, WALK, BIKE or TRANSIT. Please arrange the table to get it to order;
+- `indicator_type`: if it's city, walk, bike or transit. Please arrange the table to get it to order;
 - `indicator_code`: define code for the indicator;
 - `indicator_name`: set a name;
 - `indicator_transformation`: the transformation to be applied to the indicator. If it's percent, thousand etc
 - `indicator_unit`: the unit;
-- `use_as_ind`: if the indicator is the "parent" indicator (TRUE, to be displayed on the map) or it's a "children" indicator that only is displayed on the information on the left panel. 
 
 ### [Atlas overlays](https://docs.google.com/spreadsheets/d/194T-zZZRhwAAvon7lOeyjT49jzij3SKhDM-2HyBi3Hc/edit?usp=sharing)
 This table will determine 
@@ -60,7 +59,7 @@ Information to be added to the spreadsheet:
 - `overlay_show`: if this overlay should be shown as default when the indicator is selected;
 - `format`: the file format/origin of the overlay. Right now the options are tif (the overlay is rendered after a .tif file), fgb (the overlay is rendered after a .fgb file) or mapbox (the overlay is stored as mapbox tile). This may change in the future;
 - `mapbox_id`: for the mapbox format, the mapbox id from the style that contains the overlay. The mapbox styles are currently stored at my account;
-- `fill`: the color to fill the overlay. Note that for the population/block density this is not required because they are filled based on the value of each reaster.
+- `fill`: the color to fill the overlay. Note that for the population/block density this is not required because they are filled based on the value of each raster.
 The remaining columns should be filled automatically. 
 
 
