@@ -3,8 +3,8 @@ Some steps are neccessary to setup a new database update.
 
 ## Indicator naming scheme
 Right now this is a process that I do internally after the raw database is provided, but for the future is important to follow this standard.
-Each indicator will have the following strucutre: `type_indicatorcode_year`.
-The type can be `city`, `walk`, `bike` or `transit`. The indicatorcode can be determined accordingly.
+Each indicator will have the following structure: `type_indicatorcode_year`.
+The type can be `city`, `walk`, `bike`, or `transit`. The indicatorcode can be determined accordingly.
 Right now, the suggested naming structure for each indicator is (based on how they are named right now):
 
 | type    | current_name                  | proposed_name                     | parent       |
@@ -32,12 +32,12 @@ Right now, the suggested naming structure for each indicator is (based on how th
 | transit | rtr_(mrt/brt/lrt)_2024        | transit_pnrtrtr(mrt/brt/lrt)_2024 | pnrt         |
 | transit | pnst_2024                     | transit_pnst_2024                 | pnst         |
 
-It's important that each indicator follow the naming scheme in the column `proposed_name`. 
-Also not that each indicator is part of a "parent" indicator. The parent column will determine that children, with the first indicator of each parent representing the main indicator.
+Each indicator must follow the naming scheme in the column `proposed_name`. 
+Also, note that each indicator is part of a "parent" indicator. The parent column will determine the children, with the first indicator of each parent representing the main indicator.
 
-## Adding the indicators to the support spreadsheets
+## Adding new indicators to the support spreadsheets
 
-Right now there are two support Google Sheets: one with general information about the indicator, and other with the overlay info for each indicator.
+Right now there are two support Google Sheets: one with general information about the indicator, and the other with the overlay info for each indicator.
 **As you add a new indicator, you should add the information about the new indicator** as such:
 
 ### [Atlas indicators](https://docs.google.com/spreadsheets/d/13LZoiy0RcQ_ivc8SOoiU9ctHq5GQY48dpNbCpU9GzKk/edit?usp=sharing)
@@ -47,7 +47,7 @@ Information to be added to the spreadsheet:
 - `indicator_name`: set a name;
 - `indicator_transformation`: the transformation to be applied to the indicator. If it's percent, thousand etc
 - `indicator_unit`: the unit;
-- `use_as_ind`: if the indicator is the "parent" indicator (yes, to be displayed on the map) of it's a sub indicator that only is displayed on the information on the left panel. 
+- `use_as_ind`: if the indicator is the "parent" indicator (TRUE, to be displayed on the map) or it's a "children" indicator that only is displayed on the information on the left panel. 
 
 ### [Atlas overlays](https://docs.google.com/spreadsheets/d/194T-zZZRhwAAvon7lOeyjT49jzij3SKhDM-2HyBi3Hc/edit?usp=sharing)
 This table will determine 
@@ -63,6 +63,3 @@ Information to be added to the spreadsheet:
 The remaining columns should be filled automatically. 
 
 
-```r
-taste
-```
