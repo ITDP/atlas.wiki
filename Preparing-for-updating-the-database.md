@@ -1,7 +1,6 @@
-Some steps are neccessary to setup a new database update.
+Some steps are necessary to setup a new database update.
 
-
-## Indicator naming scheme
+## Make sure the indicator naming scheme is being followed
 Right now this is a process that I do internally after the raw database is provided, but for the future is important to follow this standard.
 Each indicator will have the following structure: `type_indicatorcode_year`.
 The type can be `city`, `walk`, `bike`, or `transit`. The indicatorcode can be determined accordingly.
@@ -34,6 +33,8 @@ Right now, the suggested naming structure for each indicator is (based on how th
 
 Each indicator must follow the naming scheme in the column `proposed_name`. 
 Also, note that each indicator is part of a "parent" indicator. The parent column will determine the children, with the first indicator of each parent representing the main indicator.
+
+# If you are adding new indicators
 
 ## Adding new indicators to the support spreadsheets
 
