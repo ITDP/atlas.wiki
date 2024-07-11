@@ -48,6 +48,7 @@ Information to be added to the spreadsheet:
 - `indicator_name`: set a name;
 - `indicator_transformation`: the transformation to be applied to the indicator. If it's percent, thousand etc
 - `indicator_unit`: the unit;
+- `multi_year`: if the indicator has multiple years of data or not. Important for visualizing in the comparison panel. This probably would be deprecated next year since we are doing an update on the data and every indicator will have multiple years.
 
 ### [Atlas overlays](https://docs.google.com/spreadsheets/d/194T-zZZRhwAAvon7lOeyjT49jzij3SKhDM-2HyBi3Hc/edit?usp=sharing)
 This table will determine 
